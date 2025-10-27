@@ -1,0 +1,22 @@
+# Student Details Lookup System
+
+# Dictionary to store student data using Student ID as key
+students = {
+    "101": {"name": "Ravi Kumar", "course": "ECE", "marks": 87},
+    "102": {"name": "Priya Sharma", "course": "CSE", "marks": 92},
+    "103": {"name": "Arjun Reddy", "course": "EEE", "marks": 78},
+    "104": {"name": "Sneha Patil", "course": "ME", "marks": 85}
+}
+
+# Asking user for Student ID
+student_id = input("Enter Student ID: ")
+
+# Fetch and display details
+if student_id in students:
+    print("\nStudent Details:")
+    print("Name:", students[student_id]["name"])
+    print("Course:", students[student_id]["course"])
+    print("Marks:", students[student_id]["marks"])
+else:
+    print("No student found with this ID.")
+
